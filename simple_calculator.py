@@ -9,7 +9,7 @@ class Calculator:
         return a * b 
 
     def divide(self, a, b): 
-        return a / b 
+        return c / d 
 
     def modulo(self, a, b): 
         return a % b 
