@@ -2,8 +2,8 @@ class Calculator:
     def add(self, a, b): 
         return a + b 
 
-    def subtract(self, a, b): 
-        return a - b 
+    def subtract(self, six, seven): 
+        return six - seven
 
     def multiply(self, a, b): 
         return a * b 
