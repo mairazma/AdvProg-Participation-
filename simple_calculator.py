@@ -11,7 +11,7 @@ class Calculator:
     def divide(self, a, b): 
         return c / d 
 
-    def modulo(self, a, b): 
+    def ModuloOperator(self, a, b): 
         return a % b 
     
     def power(self, a, b): 
@@ -23,5 +23,5 @@ if __name__ == "__main__":
     print("Subtraction: ", calc.subtract(10, 5)) 
     print("Multiplication: ", calc.multiply(10, 5)) 
     print("Division: ", calc.divide(10, 5)) 
-    print("Modulo: ", calc.modulo(10, 5)) 
+    print("Modulo: ", calc.ModuloOperator(10, 5)) 
     print("Power: ", calc.power(10, 5)) 
